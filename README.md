@@ -6,8 +6,8 @@
 
 ### Cine, series y televisión en vivo, con el cuidado que merecen.
 
-Astra TV le da a tu lista Xtream Codes la experiencia de una gran plataforma:<br />
-TV en vivo con guía y repetición, películas y series con su ficha completa,<br />
+Astra TV le da a tu servicio la experiencia de una gran plataforma:<br />
+TV en vivo con programación y repetición, películas y series con su ficha completa,<br />
 en tu PC con Windows, tu TV con Android, tu tablet y tu celular.
 
 <br />
@@ -49,14 +49,14 @@ Cada título llega con su nombre en español, su logo, su mejor imagen, su repar
 
 #### Al instante
 
-El catálogo vive en tu equipo. Abrir una categoría, buscar o cambiar de canal ocurre sin esperas, aunque tu lista tenga decenas de miles de títulos.
+El catálogo vive en tu equipo. Abrir una categoría, buscar o cambiar de canal ocurre sin esperas, aunque tu catálogo tenga decenas de miles de títulos.
 
 </td>
 <td width="33%" valign="top">
 
 #### Solo tuya
 
-Sin cuentas ni anuncios. Tus credenciales viajan únicamente a tu proveedor; tu historial, tus favoritos y tus ajustes se quedan en tu equipo.
+Sin cuentas ni anuncios. Te activas con un código, una vez; los datos de acceso viajan únicamente a tu proveedor; tu historial, tus favoritos y tus ajustes se quedan en tu equipo.
 
 </td>
 </tr>
@@ -70,10 +70,10 @@ Recorre los canales con una vista previa que ya está reproduciendo y mira qué 
 
 <p align="center">
   <img src="assets/screenshots/live.jpg" width="49%" alt="TV en vivo: los canales con su programa y su avance, la vista previa en vivo y la programación del canal" />
-  <img src="assets/screenshots/guide.jpg" width="49%" alt="Guía de programación en grilla, con la línea de ahora y el programa elegido arriba" />
+  <img src="assets/screenshots/tv-live.jpg" width="49%" alt="TV en vivo en la TV: las categorías, sus canales y lo que dan ahora" />
 </p>
 
-- **Guía.** Toda la programación en una grilla, día por día, con lo que se emite ahora siempre a la vista.
+- **Programación.** Lo que da cada canal, ayer, hoy y mañana, con lo que se emite ahora siempre a la vista.
 - **Repetición.** Los programas que ya pasaron, desde su inicio, en los canales donde tu proveedor la ofrece.
 - **Retroceder en vivo.** Pausa, vuelve 10 s o recorre la línea de tiempo, que marca dónde empieza cada programa; **Ir al vivo** te devuelve al presente. Cuánto guarda depende de la memoria que le des en *Ajustes › Reproducción*.
 - **Zapping.** Cambia de canal con el teclado o con CH+ y CH− del control remoto, marca su número o vuelve al anterior.
@@ -90,11 +90,11 @@ Astra TV reconoce cada título en TMDB, sin que configures nada: su ficha trae l
   <img src="assets/screenshots/series.jpg" width="49%" alt="Ficha de Breaking Bad: su logo, Continuar T3 · E4 y los episodios de la temporada" />
 </p>
 
-- **Cada título, una vez.** Si tu lista tiene la misma película en 4K, en FHD y en otra categoría, aparece una sola vez; en su ficha eliges la versión.
-- **Filtros que entienden el catálogo.** *Género* e *Idioma original* se combinan con las categorías de tu proveedor: *Animación* + *Japonés* es el anime de tu lista, *Drama* + *Coreano*, sus doramas.
-- **Personas.** El reparto y la dirección llevan a la página de cada uno, con lo que tu lista tiene de su trabajo.
+- **Cada título, una vez.** Si tu catálogo tiene la misma película en 4K, en FHD y en otra categoría, aparece una sola vez; en su ficha eliges la versión.
+- **Filtros que entienden el catálogo.** *Género* e *Idioma original* se combinan con las categorías de tu proveedor: *Animación* + *Japonés* es el anime de tu catálogo, *Drama* + *Coreano*, sus doramas.
+- **Personas.** El reparto y la dirección llevan a la página de cada uno, con lo que tu catálogo tiene de su trabajo.
 - **Continuar viendo.** Retoma donde quedaste; al terminar un episodio, el siguiente empieza solo. *Porque viste…* sugiere lo próximo.
-- **Cómo va una serie.** *En emisión*, *Finalizada* o *Cancelada*, y los episodios estrenados que tu lista todavía no tiene.
+- **Cómo va una serie.** *En emisión*, *Finalizada* o *Cancelada*, y los episodios estrenados que tu catálogo todavía no tiene.
 - **Tráileres** dentro de la aplicación, en español latino cuando existe.
 - **Biblioteca.** Tu historial por fecha (hoy, ayer, esta semana y cada mes), tus favoritos y lo que marcaste como visto.
 - **Buscar** encuentra títulos, canales, personas, géneros e idiomas, con <kbd>Ctrl</kbd> <kbd>K</kbd> desde cualquier pantalla.
@@ -123,7 +123,7 @@ Astra TV reconoce cada título en TMDB, sin que configures nada: su ficha trae l
   <img src="assets/screenshots/phone-live.jpg" width="31%" alt="TV en vivo en el celular: la vista previa arriba y los canales debajo" />
 </p>
 
-- **Con el control remoto.** Las flechas llevan a lo más cercano en esa dirección; OK abre y, mantenido, muestra el menú de lo que tienes enfrente. CH+ y CH− cambian de canal y Atrás cierra lo abierto o vuelve atrás. Astra TV aparece en el inicio de Android TV.
+- **Con el control remoto.** Las flechas llevan a lo más cercano en esa dirección; OK abre y, mantenido, muestra el menú de lo que tienes enfrente. CH+ y CH− cambian de canal y Atrás cierra lo abierto o vuelve atrás. En un canal a pantalla completa, ↑ y ↓ cambian de canal y ← abre la lista. Astra TV aparece en el inicio de Android TV.
 - **Con el dedo.** Un toque muestra u oculta los controles del reproductor, dos toques en una mitad adelantan o retroceden 10 s, y deslizar hacia abajo sale del reproductor.
 - **En el celular y la tablet,** la aplicación llega de borde a borde y gira: con el celular de pie, Inicio, TV en vivo, Películas, Series y Biblioteca van en pestañas abajo; acostado, lleva la barra lateral, como la tablet. En el celular, el reproductor se pone horizontal solo.
 - **Ventana flotante.** En la tablet y el celular, si sales de la aplicación desde el reproductor, lo que ves sigue en la ventana flotante de Android. Para seguir viendo mientras navegas, activa *Seguir viendo en miniatura* en *Ajustes › Reproducción*.
@@ -136,7 +136,6 @@ Astra TV reconoce cada título en TMDB, sin que configures nada: su ficha trae l
 
 Cinco ambientes, de Medianoche a un negro OLED puro, y seis colores de acento. O una imagen de fondo: una de las incluidas, una foto tuya o la de tu película favorita, desenfocada bajo paneles de vidrio y oscurecida lo justo para que todo se lea.
 
-- **Varias listas**, cada una con su vencimiento, sus conexiones y el alcance de su guía.
 - **Categorías** fijadas, ocultas o protegidas con PIN.
 - **Liviana en cualquier equipo.** En *Ajustes › Rendimiento*, apaga *Animaciones continuas* y la pantalla queda quieta mientras no la usas; apaga *Máxima calidad de imagen* si tu equipo pierde cuadros. En Android empiezan apagadas.
 - **Ajustes** con buscador y *Restablecer* por sección.
@@ -155,13 +154,13 @@ Cinco ambientes, de Medianoche a un negro OLED puro, y seis colores de acento. O
 Las notas de cada versión están en [Versiones](https://github.com/sbtcontreras/astra-tv-releases/releases).
 
 > [!NOTE]
-> Astra TV es un reproductor: no incluye canales, películas ni series. Para usarlo necesitas una lista Xtream Codes de tu proveedor (servidor, usuario y contraseña).
+> Astra TV es un reproductor: no incluye canales, películas ni series. Para usarlo necesitas el código de 8 caracteres que te da quien te ofrece el servicio.
 
 ### En Windows
 
 1. **[Descarga `AstraTV.exe`](https://github.com/sbtcontreras/astra-tv-releases/releases/latest/download/AstraTV.exe)**.
-2. Guárdalo donde quieras, incluso en un pendrive, y ábrelo. No hay nada que instalar; tus listas y ajustes quedan en cada equipo donde lo abras.
-3. Agrega tu lista con el servidor, el usuario y la contraseña de tu proveedor.
+2. Guárdalo donde quieras, incluso en un pendrive, y ábrelo. No hay nada que instalar; tu servicio y tus ajustes quedan en cada equipo donde lo abras.
+3. Ingresa tu código.
 
 La primera vez, Windows puede mostrar *«Windows protegió su PC»*: haz clic en **Más información** y luego en **Ejecutar de todas formas**. Solo ocurre una vez; si prefieres comprobar el archivo antes, sigue los pasos de [Verificar la descarga](#verificar-la-descarga).
 
@@ -169,7 +168,7 @@ La primera vez, Windows puede mostrar *«Windows protegió su PC»*: haz clic en
 
 1. En el equipo, descarga el APK que le corresponde ([¿64 o 32 bits?](#64-o-32-bits)).
 2. Ábrelo. Android te pide permitir que el navegador (o *Archivos*) instale apps: actívalo y elige **Instalar**.
-3. Abre Astra TV y agrega tu lista.
+3. Abre Astra TV e ingresa tu código.
 
 **En una TV sin navegador**, instala *Downloader* desde Google Play (o desde la Appstore de Amazon, en Fire TV), permítele instalar apps y escribe con el control el código del APK:
 
@@ -197,18 +196,13 @@ Después, cada equipo se actualiza solo con el mismo tipo que instalaste.
 
 Astra TV busca versiones nuevas al abrirse y cada 6 horas. Antes de instalar una, comprueba su firma digital (ed25519) con la clave incluida en la aplicación; si no coincide, la descarta. En Windows solo te pide reiniciar; en Android abre el instalador del sistema, que acepta la versión nueva solo si viene firmada con la misma clave.
 
-Puedes desactivar la búsqueda automática en **Ajustes › Acerca de** y buscar a mano cuando quieras. Si alguna versión empieza de cero, el aviso de actualización lo dice antes que nada, para que exportes tus listas primero (en la TV, anota el servidor, el usuario y la contraseña de cada una).
+Puedes desactivar la búsqueda automática en **Ajustes › Acerca de** y buscar a mano cuando quieras. Si alguna versión empieza de cero, el aviso de actualización lo dice antes que nada, para que tengas tu código a mano.
 
 <br />
 
 ## Tus datos, en tu equipo
 
-Listas, catálogo, favoritos, historial y ajustes se guardan en tu equipo: en Windows, en `%LOCALAPPDATA%\app.astratv.desktop`; en Android, en los datos de la aplicación. Para empezar de cero, en cualquier equipo, usa **Ajustes › Datos › Borrar todos los datos**.
-
-Para llevar tus listas a otro equipo, expórtalas en **Ajustes › Listas › Exportar** a un archivo `.astra` e impórtalo allá, desde la bienvenida o desde **Ajustes › Listas › Importar**. En la TV, que no tiene selector de archivos, estas opciones no aparecen.
-
-> [!WARNING]
-> El archivo `.astra` incluye las contraseñas de tus listas en texto legible. Guárdalo como guardarías una contraseña y compártelo solo por un canal privado.
+Tu servicio, tu catálogo, tus favoritos, tu historial y tus ajustes se guardan en tu equipo: en Windows, en `%LOCALAPPDATA%\app.astratv.desktop`; en Android, en los datos de la aplicación. Para empezar de cero, en cualquier equipo, usa **Ajustes › Datos › Borrar todos los datos**.
 
 <br />
 
@@ -257,7 +251,6 @@ Para llevar tus listas a otro equipo, expórtalas en **Ajustes › Listas › Ex
 | <kbd>Intro</kbd> | Ver el canal elegido; en el que ya ves, abrir el reproductor |
 | <kbd>Esc</kbd> | Volver al canal que estás viendo |
 | <kbd>F</kbd> | Agregar o quitar de Favoritos |
-| <kbd>G</kbd> | Canales o Guía |
 
 **Toda la aplicación**
 
@@ -293,13 +286,7 @@ Si el primer valor coincide con el comienzo del segundo, el archivo es exactamen
 <details>
 <summary><b>¿Astra TV incluye canales, películas o series?</b></summary>
 <br />
-No. Astra TV es el reproductor: muestra el catálogo de la lista Xtream Codes que te entrega tu proveedor.
-</details>
-
-<details>
-<summary><b>¿Funciona con listas M3U?</b></summary>
-<br />
-Por ahora, solo con listas Xtream Codes (servidor, usuario y contraseña).
+No. Astra TV es el reproductor: muestra el catálogo del servicio que activas con tu código.
 </details>
 
 <details>
@@ -317,7 +304,7 @@ Astra TV dibuja su interfaz con el WebView de Android, y necesita la versión 11
 <details>
 <summary><b>Un canal se corta a los pocos segundos. ¿Por qué?</b></summary>
 <br />
-Casi siempre es porque tu cuenta está usando todas sus conexiones, por ejemplo con otro equipo viendo la misma lista. Astra TV te avisa cuando llegas al límite, y en <b>Ajustes › Listas</b>, en la página de tu lista, ves cuántas conexiones permite tu cuenta.
+Casi siempre es porque ya se está viendo en todas las pantallas de tu servicio, por ejemplo con otro equipo mirando al mismo tiempo. Astra TV te avisa cuando llegas al límite, y en <b>Ajustes › Servicio</b> ves cuántas pantallas permite tu servicio y en qué equipos.
 </details>
 
 <details>
