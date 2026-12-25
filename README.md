@@ -134,10 +134,10 @@ Astra TV reconoce cada título en TMDB, sin que configures nada: su ficha trae l
 
 <img align="right" src="assets/screenshots/appearance.jpg" width="46%" alt="Ajustes › Apariencia con una imagen de fondo desenfocada bajo paneles de vidrio" />
 
-Cinco ambientes, de Medianoche a un negro OLED puro, y seis colores de acento. O una imagen de fondo: una de las incluidas, una foto tuya o la de tu película favorita, desenfocada bajo paneles de vidrio y oscurecida lo justo para que todo se lea.
+Doce temas, de la noche violeta de Astra a los tonos cálidos de Atardecer, y un fondo negro puro para pantallas OLED. O una imagen de fondo: una de las incluidas, una foto tuya o la de tu película favorita, desenfocada bajo paneles de vidrio y oscurecida lo justo para que todo se lea.
 
 - **Categorías** fijadas, ocultas o protegidas con PIN.
-- **Liviana en cualquier equipo.** En *Ajustes › Rendimiento*, apaga *Animaciones continuas* y la pantalla queda quieta mientras no la usas; apaga *Máxima calidad de imagen* si tu equipo pierde cuadros. En Android empiezan apagadas.
+- **Liviana en cualquier equipo.** En *Ajustes › Rendimiento*, apaga *Animaciones de la interfaz* y todo cambia de una vez; apaga *Cargar las fichas por adelantado* y recorrer las carátulas pesa menos; apaga *Animaciones continuas* y la pantalla queda quieta mientras no la usas; apaga *Máxima calidad de imagen* si tu equipo pierde cuadros. En Android las dos últimas empiezan apagadas, y en la TV las cuatro.
 - **Ajustes** con buscador y *Restablecer* por sección.
 
 <br clear="right" />
