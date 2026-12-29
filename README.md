@@ -21,7 +21,7 @@ en tu PC con Windows, tu TV con Android, tu tablet y tu celular.
 <br />
 
 <a href="https://github.com/sbtcontreras/astra-tv-releases/releases/latest"><img src="https://img.shields.io/github/v/release/sbtcontreras/astra-tv-releases?style=flat-square&label=versi%C3%B3n&color=8b5cf6&labelColor=1b1640" alt="Última versión" /></a>
-<a href="https://github.com/sbtcontreras/astra-tv-releases/releases"><img src="https://img.shields.io/github/downloads/sbtcontreras/astra-tv-releases/total?style=flat-square&label=descargas&color=ec4899&labelColor=1b1640" alt="Descargas" /></a>
+<a href="https://github.com/sbtcontreras/astra-tv-releases/releases"><img src="https://img.shields.io/github/downloads/sbtcontreras/astra-tv-releases/total?style=flat-square&label=descargas&color=a884ff&labelColor=1b1640" alt="Descargas" /></a>
 <a href="#en-windows"><img src="https://img.shields.io/badge/Windows-10_%7C_11-c4b5fd?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTMgM2g4LjV2OC41SDN6TTEyLjUgM0gyMXY4LjVoLTguNXpNMyAxMi41aDguNVYyMUgzek0xMi41IDEyLjVIMjFWMjFoLTguNXoiLz48L3N2Zz4%3D&labelColor=1b1640" alt="Windows 10 y 11" /></a>
 <a href="#en-android"><img src="https://img.shields.io/badge/Android-8_o_m%C3%A1s_nuevo-c4b5fd?style=flat-square&logo=android&logoColor=white&labelColor=1b1640" alt="Android 8 o más nuevo" /></a>
 
@@ -76,8 +76,9 @@ Recorre los canales con una vista previa que ya está reproduciendo y mira qué 
 - **Programación.** Lo que da cada canal, ayer, hoy y mañana, con lo que se emite ahora siempre a la vista.
 - **Repetición.** Los programas que ya pasaron, desde su inicio, en los canales donde tu proveedor la ofrece.
 - **Retroceder en vivo.** Pausa, vuelve 10 s o recorre la línea de tiempo, que marca dónde empieza cada programa; **Ir al vivo** te devuelve al presente. Cuánto guarda depende de la memoria que le des en *Ajustes › Reproducción*.
+- **Tus canales, en Inicio.** Los últimos que viste, con lo que dan ahora y cuánto lleva; si todavía no ves ninguno, tus favoritos.
 - **Zapping.** Cambia de canal con el teclado o con CH+ y CH− del control remoto, marca su número o vuelve al anterior.
-- **Sin cortes.** Si la señal se cae, Astra TV se reconecta sola. Si tu cuenta ya usa todas sus conexiones, te lo dice.
+- **Sin cortes.** Si la señal se cae, Astra TV se reconecta sola, y si un canal se queda mudo, el sonido vuelve en unos segundos. Si te quedas sin internet o tu cuenta ya usa todas sus conexiones, te lo dice.
 
 <br />
 
@@ -108,6 +109,7 @@ Astra TV reconoce cada título en TMDB, sin que configures nada: su ficha trae l
 - **Subtítulos que llegan solos.** Aparecen cuando el audio está en otro idioma. Si el título no los trae en español, Astra TV los busca en OpenSubtitles y los agrega; el tamaño, el fondo y la sincronía se ajustan desde el mismo menú.
 - **Tus idiomas, por serie.** El audio y los subtítulos que eliges en una serie se recuerdan para sus demás episodios.
 - **Miniatura, en Windows.** Sal del reproductor y lo que ves sigue en una esquina mientras exploras; arrástrala a la que prefieras y la próxima vez aparece ahí. O déjalo flotando sobre tus otras ventanas con <kbd>P</kbd>.
+- **Sonido.** *Igualar volumen* deja que los diálogos se oigan y que nada suene de golpe; *Sonido envolvente* es para una barra de sonido o un receptor. Los dos están en *Ajustes › Reproducción*.
 - **Imagen.** Ajustar, rellenar, estirar o forzar 16:9, 4:3 y 21:9, e información de la transmisión en tiempo real.
 - **Motor mpv.** Arranque rápido, decodificación por hardware y compatibilidad con prácticamente cualquier formato.
 
@@ -126,6 +128,7 @@ Astra TV reconoce cada título en TMDB, sin que configures nada: su ficha trae l
 - **Con el control remoto.** Las flechas llevan a lo más cercano en esa dirección; OK abre y, mantenido, muestra el menú de lo que tienes enfrente. CH+ y CH− cambian de canal y Atrás cierra lo abierto o vuelve atrás. En un canal a pantalla completa, ↑ y ↓ cambian de canal y ← abre la lista. Astra TV aparece en el inicio de Android TV.
 - **Con el dedo.** Un toque muestra u oculta los controles del reproductor, dos toques en una mitad adelantan o retroceden 10 s, y deslizar hacia abajo sale del reproductor.
 - **En el celular y la tablet,** la aplicación llega de borde a borde y gira: con el celular de pie, Inicio, TV en vivo, Películas, Series y Biblioteca van en pestañas abajo; acostado, lleva la barra lateral, como la tablet. En el celular, el reproductor se pone horizontal solo.
+- **Tú eliges la versión.** Si tu equipo Android abre con las pantallas de otro tipo, cámbialas en *Ajustes › Apariencia › Tipo de equipo*.
 - **Ventana flotante.** En la tablet y el celular, si sales de la aplicación desde el reproductor, lo que ves sigue en la ventana flotante de Android. Para seguir viendo mientras navegas, activa *Seguir viendo en miniatura* en *Ajustes › Reproducción*.
 
 <br />
@@ -248,6 +251,7 @@ Tu servicio, tu catálogo, tus favoritos, tu historial y tus ajustes se guardan 
 | Tecla | Acción |
 |---|---|
 | <kbd>↑</kbd> <kbd>↓</kbd> | Recorrer los canales sin cambiar el que ves |
+| <kbd>Inicio</kbd> <kbd>Fin</kbd> | Ir al primer canal de la lista o al último |
 | <kbd>Intro</kbd> | Ver el canal elegido; en el que ya ves, abrir el reproductor |
 | <kbd>Esc</kbd> | Volver al canal que estás viendo |
 | <kbd>F</kbd> | Agregar o quitar de Favoritos |
@@ -299,6 +303,24 @@ Si probaste el de 64 bits, tu equipo usa Android de 32 bits: instala <a href="
 <summary><b>Al abrirla, me pide actualizar Android System WebView.</b></summary>
 <br />
 Astra TV dibuja su interfaz con el WebView de Android, y necesita la versión 119 o más nueva. Elige <b>Abrir Google Play</b>, actualízalo (en Android 8 y 9, actualiza también Google Chrome) y vuelve a abrir Astra TV. Muchas TV box no certificadas por Google no pueden actualizarlo, aunque tengan Google Play: siguen usando el WebView que traen de fábrica, y en ellas Astra TV no funciona.
+</details>
+
+<details>
+<summary><b>Mi TV box muestra la versión de celular. ¿Cómo la cambio?</b></summary>
+<br />
+Algunas TV box se presentan como un celular. En <b>Ajustes › Apariencia › Tipo de equipo</b>, elige <b>TV</b>: Astra TV se reinicia con las pantallas y los controles para el control remoto.
+</details>
+
+<details>
+<summary><b>Faltan carátulas o fichas. ¿Qué hago?</b></summary>
+<br />
+Se completan solas después de activar tu servicio, y Astra TV dice cuántas faltan. En <b>Ajustes › Servicio</b> ves cómo van y puedes volver a pedirlas con <b>Actualizar fichas</b>. Los títulos que no están en TMDB se muestran como los nombra tu proveedor.
+</details>
+
+<details>
+<summary><b>Actualicé y sigo viendo el ícono anterior.</b></summary>
+<br />
+La versión 1.10.2 estrena logo. Windows y algunos Android guardan una copia del ícono y pueden tardar en cambiarla; suele bastar con reiniciar el equipo.
 </details>
 
 <details>

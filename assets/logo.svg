@@ -1,17 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Astra TV">
+  <!-- The A is a folded ribbon; the play fits into it and lights it. logo-small.svg is its drawing up to 56 px. -->
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1b1640"/>
-      <stop offset="1" stop-color="#07060f"/>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b1439"/>
+      <stop offset="1" stop-color="#0c0819"/>
     </linearGradient>
-    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#c4b5fd"/>
-      <stop offset="0.55" stop-color="#8b5cf6"/>
-      <stop offset="1" stop-color="#ec4899"/>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="545" cy="690" r="460">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="front" gradientUnits="userSpaceOnUse" x1="520" y1="196" x2="250" y2="826">
+      <stop offset="0" stop-color="#fff6df"/>
+      <stop offset="0.28" stop-color="#dccbff"/>
+      <stop offset="0.66" stop-color="#a884ff"/>
+      <stop offset="1" stop-color="#7443f0"/>
     </linearGradient>
+    <linearGradient id="back" gradientUnits="userSpaceOnUse" x1="500" y1="196" x2="780" y2="826">
+      <stop offset="0" stop-color="#5a2cd6"/>
+      <stop offset="0.35" stop-color="#6f40f2"/>
+      <stop offset="0.7" stop-color="#5b2fd6"/>
+      <stop offset="1" stop-color="#4520ae"/>
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="500" y1="330" x2="610" y2="292">
+      <stop offset="0" stop-color="#12073a" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#12073a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="light-front" gradientUnits="userSpaceOnUse" cx="520" cy="690" r="250">
+      <stop offset="0" stop-color="#fff0d2" stop-opacity="0.9"/>
+      <stop offset="0.45" stop-color="#fff0d2" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff0d2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="light-back" gradientUnits="userSpaceOnUse" cx="570" cy="690" r="310">
+      <stop offset="0" stop-color="#ffe6c4"/>
+      <stop offset="0.42" stop-color="#dcbcff" stop-opacity="0.9"/>
+      <stop offset="0.72" stop-color="#a272ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lamp" gradientUnits="userSpaceOnUse" x1="480" y1="560" x2="560" y2="820">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.5" stop-color="#fff6df"/>
+      <stop offset="1" stop-color="#ffe2ae"/>
+    </linearGradient>
+    <path id="back-leg" d="M486 198.9A20.0 20.0 0 0 1 504.7 172L551.5 172A32.0 32.0 0 0 1 580.6 190.6L863.7 803.4A30.0 30.0 0 0 1 836.5 846L742.1 846A24.0 24.0 0 0 1 719.6 830.3Z"/>
+    <path id="front-leg" d="M443.4 190.6A32.0 32.0 0 0 1 472.5 172L554.2 172A12.0 12.0 0 0 1 565.3 188.5L304.7 831A24.0 24.0 0 0 1 282.4 846L187.5 846A30.0 30.0 0 0 1 160.3 803.4Z"/>
+    <path id="play" d="M462 588.5A26.0 26.0 0 0 1 500.3 565.6L679.5 661.8A32.0 32.0 0 0 1 679.5 718.2L500.3 814.4A26.0 26.0 0 0 1 462 791.5Z"/>
+    <mask id="room" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <use href="#play" fill="#000" stroke="#000" stroke-width="68" stroke-linejoin="round"/>
+    </mask>
   </defs>
-  <rect x="32" y="32" width="960" height="960" rx="232" fill="url(#bg)"/>
-  <rect x="33" y="33" width="958" height="958" rx="231" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
-  <path d="M512 196 C540 380 644 484 828 512 C644 540 540 644 512 828 C484 644 380 540 196 512 C380 484 484 380 512 196 Z" fill="url(#mark)"/>
-  <path d="M470 430 L604 512 L470 594 Z" fill="#07060f" fill-opacity="0.85"/>
+  <g id="tile">
+    <rect x="32" y="32" width="960" height="960" rx="232" fill="url(#ground)"/>
+    <rect x="32" y="32" width="960" height="960" rx="232" fill="url(#glow)"/>
+    <rect x="35" y="35" width="954" height="954" rx="229" fill="none" stroke="#b79bff" stroke-opacity="0.16" stroke-width="6"/>
+  </g>
+  <g id="mark">
+    <g mask="url(#room)">
+      <use href="#back-leg" fill="url(#back)"/>
+      <use href="#back-leg" fill="url(#fold)"/>
+      <use href="#back-leg" fill="url(#light-back)"/>
+      <use href="#front-leg" fill="url(#front)"/>
+      <use href="#front-leg" fill="url(#light-front)"/>
+    </g>
+    <use href="#play" fill="url(#lamp)"/>
+  </g>
 </svg>
